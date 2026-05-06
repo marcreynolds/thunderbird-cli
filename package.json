@@ -12,6 +12,7 @@
   "scripts": {
     "test": "node test/quick-test.mjs",
     "test:mcp": "node test/mcp-test.mjs",
+    "test:security": "node test/bridge-security-test.mjs",
     "bridge": "node bridge/bridge.js",
     "tb": "node cli/src/cli.js",
     "build:xpi": "node scripts/build-xpi.mjs"
